@@ -3,6 +3,9 @@ import { Home } from "./inicio";
 import { User } from "./usuario";
 import { Users } from "./usuarios2";
 import { OptimizedImagesComponent } from "../learning/componentes/optimizacionImagenes";
+import { App } from "./formaReactivas";
+import { InjecComponente } from "../learning/componentes/car.app";
+import { Tilin } from "../learning/componentes/reversetuberias";
 
 export const routes: Routes = [
     {
@@ -24,6 +27,21 @@ export const routes: Routes = [
         path: 'users',
         title: 'Users',
         component: Users
+    },
+    {
+        path: 'form-reactive',
+        title: 'Form Reactive',
+        component: App
+    },
+    {
+        path: 'inyeccion-dependencias',
+        title: 'iyeccion de dependencias',
+        component: InjecComponente
+    },
+    { 
+        path: 'inversa-pipes',
+        title: 'tuberias inversas',
+        component: Tilin
     }
     
 ];
